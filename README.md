@@ -12,8 +12,8 @@ I am a passionate software developer specializing in React and React Native. I f
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="profile/stats.svg" width="48%" alt="Thadar Shin Htet's GitHub Stats" />
-  <img src="profile/streak.svg" width="48%" alt="Thadar Shin Htet's GitHub Streak Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Thadar01&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Thadar01&theme=github-dark-blue&hide_border=true" width="48%" />
 </p>
 
 ### 📊 Tech Stack
