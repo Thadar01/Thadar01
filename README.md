@@ -7,7 +7,7 @@ I am a passionate software developer specializing in React and React Native. I f
 - 💻 Currently working on: Web and mobile applications using React and React Native.
 - 🌱 Currently learning: Exploring new frontend frameworks and advanced state management.
 - 🛠 Core Stack: JavaScript (ES6+), TypeScript, React, React Native, Zustand, HTML & CSS.
-- 📫 How to reach me: [Your Email Here] (mailto:your.email@example.com)
+- 📫 How to reach me: [Your Email Here] (thadarshinhtet2019@gmail.com)
 - 🌐 Portfolio: [Stay Tuned!]
 
 ## 📊 GitHub Stats
