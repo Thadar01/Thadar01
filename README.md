@@ -7,13 +7,13 @@ I am a passionate software developer specializing in React and React Native. I f
 - 💻 Currently working on: Web and mobile applications using React and React Native.
 - 🌱 Currently learning: Exploring new frontend frameworks and advanced state management.
 - 🛠 Core Stack: JavaScript (ES6+), TypeScript, React, React Native, Zustand, HTML & CSS.
-- 📫 How to reach me: [thadarshinhtet2019@gmail.com] (thadarshinhtet2019@gmail.com)
+- 📫 How to reach me: [thadarshinhtet2019@gmail.com](mailto:thadarshinhtet2019@gmail.com)
 - 🌐 Portfolio: [Stay Tuned!]
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Thadar01&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Thadar01&theme=github-dark-blue&hide_border=true" width="48%" />
+  <img src="profile/stats.svg" width="48%" alt="Thadar Shin Htet's GitHub Stats" />
+  <img src="profile/streak.svg" width="48%" alt="Thadar Shin Htet's GitHub Streak Stats" />
 </p>
 
 ### 📊 Tech Stack
