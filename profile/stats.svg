@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Thadar Shin Htet&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 4359, Total PRs: 0, Total Issues: 0, Contributed to (last year): 18</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 4363, Total PRs: 0, Total Issues: 0, Contributed to (last year): 18</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 201.58576483238332;
+        stroke-dashoffset: 201.58576222701555;
       }
     }
   
